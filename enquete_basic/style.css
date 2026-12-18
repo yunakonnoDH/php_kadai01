@@ -1,0 +1,7 @@
+body { font-family: sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; color: #333; }
+h1 { border-bottom: 3px solid #4a90c2; padding-bottom: 8px; }
+input[type=text], input[type=email], select, textarea { padding: 6px; font-size: 1rem; }
+button { background: #4a90c2; color: #fff; border: none; padding: 10px 24px; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
+th { background: #eef5fb; }
